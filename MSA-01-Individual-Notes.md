@@ -14,3 +14,25 @@
 | **Kai** | PM / Gopher | [[MSA-01-Individual-Kai]] |
 | **hsuncho** | Backend | [[MSA-01-Individual-hsuncho]] |
 | **eeyoungsong** | Backend | [[MSA-01-Individual-eeyoungsong]] |
+---
+---
+
+## 🤖 AI-Native Study Guide (with Gemini)
+Gemini를 효율적으로 활용하여 **토론의 품질**을 높이는 방법입니다. 개인 페이지 작성 시 적극 활용하세요.
+
+1.  **Trade-off 분석:** "이 패턴의 장점 말고, 우리 서비스에 도입했을 때 예상되는 **가장 치명적인 단점 3가지**는 뭐야?"
+2.  **가상 면접:** "내가 CTO라면, 이 설계를 제안한 팀원에게 어떤 **공격적인 질문**을 던질까? 5가지만 뽑아줘."
+3.  **질문 아카이빙:** 제미나이와 대화하다가 "이건 진짜 우리끼리 얘기해봐야겠다" 싶은 내용은 하단 **Discussion Points**에 무조건 기록합니다.
+
+---
+
+## 📝 개인 페이지 작성 가이드
+1.  사이드바 혹은 위 표의 **자신 이름 링크**를 클릭하여 페이지를 생성합니다.
+2.  날짜별로 학습한 내용, Gemini와의 인사이트, 질문 리스트를 자유롭게 적습니다.
+3.  **반드시 포함할 섹션:** `### ❓ Discussion Points` (3월 토론 발제용)
+
+---
+
+## 🔗 Shortcut
+- [[MSA-Home]] : 과목 메인으로 돌아가기
+- [[MSA-00-Resources]] : 참고자료 보러가기
