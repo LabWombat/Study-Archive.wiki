@@ -15,7 +15,6 @@
 | **hsuncho** | Backend | [[MSA-01-Individual-hsuncho]] |
 | **eeyoungsong** | Backend | [[MSA-01-Individual-eeyoungsong]] |
 ---
----
 
 ## 🤖 AI-Native Study Guide (with Gemini)
 Gemini를 효율적으로 활용하여 **토론의 품질**을 높이는 방법입니다. 개인 페이지 작성 시 적극 활용하세요.
