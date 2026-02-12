@@ -1,6 +1,6 @@
-← [Home](Home) | [MSA Study](MSA-Home) | [Individual Notes](MSA-01-Individual-Notes)
+← [Home](Home) | [MSA Study](MSA-Home) | [Individual Notes](MSA-01-Individual-Notes) | [eeyoungsong Notes](MSA-01-Individual-eeyoungsong)
 
-# 📒 Kai — MSA Notes
+# 📒 eeyoungsong — MSA Notes
 ---
 
 ## 📚 All Notes
