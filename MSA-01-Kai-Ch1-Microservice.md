@@ -1,4 +1,4 @@
-← [Home](Home) | [MSA Study](MSA-Home) | [Individual Notes](MSA-01-Individual-Notes)
+← [Home](Home) | [MSA Study](MSA-Home) | [Individual Notes](MSA-01-Individual-Notes) | [Kai-Note](MSA-01-Individual-Kai)
 
 # 📚 Microservice Architecture 
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/e1e5ebd5-e89f-4436-9036-782e3793f6bb" />
