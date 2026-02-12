@@ -1,6 +1,6 @@
 ← [Home](Home) | [MSA Study](MSA-Home) | [Individual Notes](MSA-01-Individual-Notes)
 
-# 📒 {이름} — MSA Notes
+# 📒 Kai — MSA Notes
 ---
 
 ## 📚 All Notes
