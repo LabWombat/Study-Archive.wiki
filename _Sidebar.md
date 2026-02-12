@@ -8,7 +8,7 @@
 
 ---
 ### ⚙️ Admin
-- [[Study-Protocol]]
+- [[Template]]
 - [[Member-Profiles]]
 
 ---
