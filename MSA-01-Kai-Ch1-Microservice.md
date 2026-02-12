@@ -1,9 +1,11 @@
 ← [Home](Home) | [MSA Study](MSA-Home) | [Individual Notes](MSA-01-Individual-Notes)
 
 # 📚 Microservice Architecture 
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/e1e5ebd5-e89f-4436-9036-782e3793f6bb" />
+
 - Building Microservices: Designing Fine-Grained Systems
 - Author: Sam Newman
-- Chapter: 1. What are Microservices?
+- Chapter: {챕터·섹션}
 - Date: YYYY-MM-DD
 - Tags: #{키워드1} #{키워드2} #{키워드3}
 - Level: ★★★☆☆
