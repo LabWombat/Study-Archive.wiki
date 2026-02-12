@@ -1,3 +1,5 @@
+← [Home](Home) | [MSA](MSA-Home)
+
 # 🏗️ [MSA] 01. Individual Notes
 
 > **"혼자 깊게 파고, 팀과 넓게 나눕니다."** 
