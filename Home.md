@@ -1,6 +1,4 @@
 # 📚 LabWombat Study Archive
 
-## 📘 MSA
-👉 [Enter MSA Track](MSA-Home)
-
-( Microservices Architecture )
+## 📘 MSA ( Microservices Architecture )
+👉 [Enter MSA Track](MSA-Home) 
