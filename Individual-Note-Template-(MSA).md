@@ -1,7 +1,8 @@
 ← [Home](Home) | [MSA Study](MSA-Home) | [Individual Notes](MSA-01-Individual-Notes)
 
 # 📚 Microservice Architecture 
-- Building Microservices: Designing Fine-Grained Systems (Sam Newman)
+- Building Microservices: Designing Fine-Grained Systems
+- Author: Sam Newman
 — Chapter: {챕터·섹션}
 - Date: YYYY-MM-DD
 - Tags: #{키워드1} #{키워드2} #{키워드3}
