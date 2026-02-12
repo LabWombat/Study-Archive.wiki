@@ -4,4 +4,4 @@
 ---
 
 ## 📚 All Notes
-- [MSA-01-Kai-Ch1](MSA-01-Kai-Ch1-Microservice)
+- [MSA-01-Kai-Ch1-Microservice](MSA-01-Kai-Ch1-Microservice)
