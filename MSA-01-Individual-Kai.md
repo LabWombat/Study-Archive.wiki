@@ -1,4 +1,4 @@
-← [Home](Home) | [MSA Study](MSA-Home) | [Individual Notes](MSA-01-Individual-Notes)
+← [Home](Home) | [MSA Study](MSA-Home) | [Individual Notes](MSA-01-Individual-Notes) | [Kai Notes](MSA-01-Individual-Kai)
 
 # 📒 Kai — MSA Notes
 ---
