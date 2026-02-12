@@ -5,7 +5,7 @@
 
 - Building Microservices: Designing Fine-Grained Systems
 - Author: Sam Newman
-- Chapter: {챕터·섹션}
+- Chapter: 1. What Are Microservices?
 - Date: YYYY-MM-DD
 - Tags: #{키워드1} #{키워드2} #{키워드3}
 - Level: ★★★☆☆
