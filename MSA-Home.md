@@ -1,3 +1,5 @@
+← [Home](Home) | [MSA](MSA-Home)
+
 # 🏗️ System Architecture & MSA Study (Deep Dive)
 
 > **"무작정 코드를 짜기보다 아키텍처의 본질(Trade-off)을 고민합니다."**
