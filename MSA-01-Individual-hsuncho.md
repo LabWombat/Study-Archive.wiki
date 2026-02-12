@@ -1,6 +1,6 @@
-← [Home](Home) | [MSA Study](MSA-Home) | [Individual Notes](MSA-01-Individual-Notes)
+← [Home](Home) | [MSA Study](MSA-Home) | [Individual Notes](MSA-01-Individual-Notes) | [hsuncho Notes](MSA-01-Individual-hsuncho)
 
-# 📒 Kai — MSA Notes
+# 📒 hsuncho — MSA Notes
 ---
 
 ## 📚 All Notes
