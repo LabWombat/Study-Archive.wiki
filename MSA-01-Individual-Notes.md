@@ -37,3 +37,4 @@ Gemini를 효율적으로 활용하여 **토론의 품질**을 높이는 방법�
 ## 🔗 Shortcut
 - [[MSA-Home]] : 과목 메인으로 돌아가기
 - [[MSA-00-Resources]] : 참고자료 보러가기
+- [[Individual-Note-Template (MSA)]] : 템플릿
